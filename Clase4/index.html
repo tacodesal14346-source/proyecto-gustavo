@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preparatoria Horizonte: bachillerato general con áreas propedéuticas, talleres y formación integral.">
+  <title>Prepa Horizonte | Construye tu futuro</title>
+
+  <!-- Tipografía de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <!-- Nuestra hoja de estilos (se escribe en las clases 2 y 3) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura (se activa en la clase 5) -->
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <!-- ============ ENCABEZADO Y NAVEGACIÓN ============ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon">🎓</span>
+        <span>Prepa <strong>Horizonte</strong></span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#inicio" class="nav__link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+        <li><a href="#oferta" class="nav__link">Oferta</a></li>
+        <li><a href="#talleres" class="nav__link">Talleres</a></li>
+        <li><a href="#faq" class="nav__link">Preguntas</a></li>
+        <li><a href="#contacto" class="nav__link">Contacto</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="btn-icon" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+        <button class="btn-icon nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO / PORTADA ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__blob hero__blob--1"></div>
+      <div class="hero__blob hero__blob--2"></div>
+      <div class="hero__blob hero__blob--3"></div>
+
+      <div class="hero__container container">
+        <div class="hero__content">
+          <span class="hero__badge">✨ Inscripciones abiertas 2027</span>
+          <h1 class="hero__title">
+            Construye tu futuro<br>
+            <span class="gradient-text typed" id="typed">sin límites</span>
+          </h1>
+          <p class="hero__text">
+            En Prepa Horizonte formamos jóvenes creativos, críticos y preparados
+            para la universidad y para la vida. Ciencia, arte, deporte y tecnología
+            en un solo lugar.
+          </p>
+          <div class="hero__buttons">
+            <a href="#contacto" class="btn btn--primary">Quiero inscribirme 🚀</a>
+            <a href="#oferta" class="btn btn--outline">Ver oferta educativa</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__circle">🎓</div>
+          <span class="hero__chip hero__chip--1">🧪 Ciencia</span>
+          <span class="hero__chip hero__chip--2">💻 Programación</span>
+          <span class="hero__chip hero__chip--3">🎨 Arte</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESTADÍSTICAS ============ -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats__grid reveal">
+          <div class="stat">
+            <span class="stat__number" data-count="1200" data-suffix="+">1,200+</span>
+            <p class="stat__label">Estudiantes</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="85">85</span>
+            <p class="stat__label">Docentes</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="25">25</span>
+            <p class="stat__label">Años de historia</p>
+          </div>
+          <div class="stat">
+            <span class="stat__number" data-count="96" data-suffix="%">96%</span>
+            <p class="stat__label">Ingreso a universidad</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Nosotros</span>
+          <h2 class="section__title">Más que una escuela, <span class="gradient-text">una comunidad</span></h2>
+          <p class="section__subtitle">
+            Creemos que cada estudiante tiene un talento único. Nuestro trabajo es ayudarte a descubrirlo.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="card reveal" style="--delay: 0s">
+            <div class="card__icon">🎯</div>
+            <h3 class="card__title">Misión</h3>
+            <p class="card__text">
+              Brindar educación media superior de calidad que desarrolle el pensamiento
+              crítico, la creatividad y el compromiso social de nuestros estudiantes.
+            </p>
+          </article>
+          <article class="card reveal" style="--delay: .15s">
+            <div class="card__icon">🔭</div>
+            <h3 class="card__title">Visión</h3>
+            <p class="card__text">
+              Ser la preparatoria referente de la región por su innovación educativa,
+              sus resultados académicos y la calidad humana de sus egresados.
+            </p>
+          </article>
+          <article class="card reveal" style="--delay: .3s">
+            <div class="card__icon">💜</div>
+            <h3 class="card__title">Valores</h3>
+            <p class="card__text">
+              Respeto, honestidad, responsabilidad, trabajo en equipo e inclusión.
+              Aquí todos cuentan y todas las voces se escuchan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OFERTA EDUCATIVA ============ -->
+    <section class="section section--alt" id="oferta">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Oferta educativa</span>
+          <h2 class="section__title">Elige el área que <span class="gradient-text">te apasiona</span></h2>
+          <p class="section__subtitle">
+            A partir de quinto semestre te especializas en un área propedéutica
+            que te prepara para la carrera de tus sueños.
+          </p>
+        </div>
+
+        <div class="offer__grid">
+          <article class="card offer-card reveal" style="--card-color: #6c5ce7; --delay: 0s">
+            <div class="card__icon">📐</div>
+            <h3 class="card__title">Físico-Matemáticas</h3>
+            <p class="card__text">Para futuros ingenieros, arquitectos y científicos.</p>
+            <ul class="offer-card__list">
+              <li>Cálculo</li>
+              <li>Física avanzada</li>
+              <li>Dibujo técnico</li>
+            </ul>
+          </article>
+          <article class="card offer-card reveal" style="--card-color: #00b894; --delay: .1s">
+            <div class="card__icon">🧬</div>
+            <h3 class="card__title">Químico-Biológicas</h3>
+            <p class="card__text">Para quienes sueñan con la medicina y las ciencias de la vida.</p>
+            <ul class="offer-card__list">
+              <li>Biología celular</li>
+              <li>Química orgánica</li>
+              <li>Anatomía</li>
+            </ul>
+          </article>
+          <article class="card offer-card reveal" style="--card-color: #fdcb6e; --delay: .2s">
+            <div class="card__icon">📊</div>
+            <h3 class="card__title">Económico-Administrativas</h3>
+            <p class="card__text">Para emprendedores y líderes del mundo de los negocios.</p>
+            <ul class="offer-card__list">
+              <li>Economía</li>
+              <li>Contabilidad</li>
+              <li>Emprendimiento</li>
+            </ul>
+          </article>
+          <article class="card offer-card reveal" style="--card-color: #ff6b9d; --delay: .3s">
+            <div class="card__icon">📚</div>
+            <h3 class="card__title">Humanidades</h3>
+            <p class="card__text">Para comunicadores, abogados, psicólogos y artistas.</p>
+            <ul class="offer-card__list">
+              <li>Filosofía</li>
+              <li>Literatura</li>
+              <li>Psicología</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TALLERES ============ -->
+    <section class="section" id="talleres">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Vida Prepa</span>
+          <h2 class="section__title">Talleres y <span class="gradient-text">clubes</span></h2>
+          <p class="section__subtitle">
+            Después de clases la diversión continúa. Elige una categoría y descubre lo que puedes hacer.
+          </p>
+        </div>
+
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="deportes">⚽ Deportes</button>
+          <button class="filter-btn" data-filter="arte">🎨 Arte</button>
+          <button class="filter-btn" data-filter="ciencia">🔬 Ciencia y tecnología</button>
+        </div>
+
+        <div class="workshops__grid reveal">
+          <article class="workshop" data-category="deportes">
+            <span class="workshop__emoji">⚽</span>
+            <h3 class="workshop__title">Fútbol</h3>
+            <p class="workshop__tag">Lunes y miércoles</p>
+          </article>
+          <article class="workshop" data-category="arte">
+            <span class="workshop__emoji">💃</span>
+            <h3 class="workshop__title">Danza</h3>
+            <p class="workshop__tag">Martes y jueves</p>
+          </article>
+          <article class="workshop" data-category="ciencia">
+            <span class="workshop__emoji">🤖</span>
+            <h3 class="workshop__title">Robótica</h3>
+            <p class="workshop__tag">Viernes</p>
+          </article>
+          <article class="workshop" data-category="deportes">
+            <span class="workshop__emoji">🏀</span>
+            <h3 class="workshop__title">Básquetbol</h3>
+            <p class="workshop__tag">Martes y jueves</p>
+          </article>
+          <article class="workshop" data-category="arte">
+            <span class="workshop__emoji">🎸</span>
+            <h3 class="workshop__title">Música</h3>
+            <p class="workshop__tag">Lunes y miércoles</p>
+          </article>
+          <article class="workshop" data-category="ciencia">
+            <span class="workshop__emoji">💻</span>
+            <h3 class="workshop__title">Club de programación</h3>
+            <p class="workshop__tag">Miércoles</p>
+          </article>
+          <article class="workshop" data-category="arte">
+            <span class="workshop__emoji">🎭</span>
+            <h3 class="workshop__title">Teatro</h3>
+            <p class="workshop__tag">Viernes</p>
+          </article>
+          <article class="workshop" data-category="deportes">
+            <span class="workshop__emoji">🏐</span>
+            <h3 class="workshop__title">Voleibol</h3>
+            <p class="workshop__tag">Lunes y viernes</p>
+          </article>
+          <article class="workshop" data-category="ciencia">
+            <span class="workshop__emoji">🔬</span>
+            <h3 class="workshop__title">Club de ciencias</h3>
+            <p class="workshop__tag">Jueves</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS FRECUENTES ============ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">FAQ</span>
+          <h2 class="section__title">Preguntas <span class="gradient-text">frecuentes</span></h2>
+        </div>
+
+        <div class="faq__list reveal">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              ¿Cuándo son las inscripciones?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>La convocatoria abre en febrero y el examen de admisión se aplica en mayo.
+              Los resultados se publican en junio en esta misma página.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              ¿Qué documentos necesito?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Acta de nacimiento, CURP, certificado de secundaria (o constancia de estudios),
+              comprobante de domicilio y 4 fotografías tamaño infantil.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              ¿Hay becas disponibles?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>Sí. Contamos con becas por excelencia académica, por talento deportivo y artístico,
+              además de apoyo para gestionar becas gubernamentales.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              ¿Cuál es el horario de clases?
+              <span class="faq__icon">+</span>
+            </button>
+            <div class="faq__answer">
+              <p>El turno matutino es de 7:00 a 14:00 h y el vespertino de 14:00 a 20:00 h.
+              Los talleres se imparten fuera del horario de clases.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Contacto</span>
+          <h2 class="section__title">¿Listo para <span class="gradient-text">unirte</span>?</h2>
+          <p class="section__subtitle">Déjanos tus datos y te enviamos toda la información.</p>
+        </div>
+
+        <div class="contact__grid">
+          <aside class="contact__info reveal">
+            <h3>Visítanos</h3>
+            <div class="contact__item">
+              <span class="contact__item-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>Av. del Conocimiento 123, Col. Centro</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-icon">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <p>(555) 123 4567</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-icon">✉️</span>
+              <div>
+                <strong>Correo</strong>
+                <p>informes@prepahorizonte.edu.mx</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-icon">🕒</span>
+              <div>
+                <strong>Horario de atención</strong>
+                <p>Lunes a viernes, 8:00 a 16:00 h</p>
+              </div>
+            </div>
+          </aside>
+
+          <form class="form reveal" id="contact-form">
+            <div class="form__group">
+              <label class="form__label" for="nombre">Nombre completo</label>
+              <input class="form__input" type="text" id="nombre" name="nombre" placeholder="Ej. Ana López" required>
+              <small class="form__error"></small>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="correo">Correo electrónico</label>
+              <input class="form__input" type="email" id="correo" name="correo" placeholder="ana@correo.com" required>
+              <small class="form__error"></small>
+            </div>
+            <div class="form__group form__group--full">
+              <label class="form__label" for="interes">¿Qué te interesa?</label>
+              <select class="form__input" id="interes" name="interes" required>
+                <option value="">Selecciona una opción</option>
+                <option value="inscripcion">Inscripción a primer semestre</option>
+                <option value="becas">Becas</option>
+                <option value="talleres">Talleres</option>
+                <option value="otro">Otro</option>
+              </select>
+              <small class="form__error"></small>
+            </div>
+            <div class="form__group form__group--full">
+              <label class="form__label" for="mensaje">Mensaje</label>
+              <textarea class="form__input" id="mensaje" name="mensaje" placeholder="Cuéntanos tus dudas..." required></textarea>
+              <small class="form__error"></small>
+            </div>
+            <button type="submit" class="btn btn--primary">Enviar mensaje ✈️</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#inicio" class="logo">
+            <span class="logo__icon">🎓</span>
+            <span>Prepa <strong>Horizonte</strong></span>
+          </a>
+          <p>Formando a la generación que cambiará el mundo, un día de clases a la vez.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__title">Navegación</h4>
+          <ul class="footer__links">
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#oferta">Oferta educativa</a></li>
+            <li><a href="#talleres">Talleres</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Alumnos</h4>
+          <ul class="footer__links">
+            <li><a href="#">Calendario escolar</a></li>
+            <li><a href="#">Consulta de calificaciones</a></li>
+            <li><a href="#">Reglamento</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__bottom">
+        © <span id="year">2026</span> Prepa Horizonte. Hecho con 💜 por el grupo de programación web.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón para volver arriba -->
+  <a href="#inicio" class="to-top" id="to-top" aria-label="Volver arriba">↑</a>
+
+  <!-- Nuestro JavaScript (se escribe en las clases 4 y 5) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
